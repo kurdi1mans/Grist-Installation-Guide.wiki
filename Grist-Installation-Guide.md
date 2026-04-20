@@ -23,9 +23,13 @@ The default port for SSH is port 22. It needs to be changed to something else to
 ```
 sudo nano /etc/ssh/sshd_config
 ```
-<img width="1486" height="1122" alt="image" src="https://github.com/user-attachments/assets/979d0846-25fd-45d0-8cc2-91097436e171" />
+<img width="1486" height="1228" alt="image" src="https://github.com/user-attachments/assets/3f734b54-8fce-4eb1-9698-602165376266" />
 
 ## Uncomment the line for the port and change the port number to something else entirely (e.g. 50983)
 
+## restart the ssh service using the command
+```
+sudo systemctl restart ssh
+```
 
 # 2- 
