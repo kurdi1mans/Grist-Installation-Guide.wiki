@@ -17,5 +17,15 @@ systemctl status ssh
 ```
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/d6696df1-90dd-41ee-9ef1-ae5cdac17e0a" />
 
-## 1.5 - Now we need to change the SSH port for better security
+## 1.5 - Change the SSH port
+The default port for SSH is port 22. It needs to be changed to something else to make hacking into the server more difficult.
+## Go to /etc/ssh/sshd_config and change the port
+```
+sudo nano /etc/ssh/sshd_config
+```
+<img width="1486" height="1122" alt="image" src="https://github.com/user-attachments/assets/979d0846-25fd-45d0-8cc2-91097436e171" />
+
+## Uncomment the line for the port and change the port number to something else entirely (e.g. 50983)
+
+
 # 2- 
