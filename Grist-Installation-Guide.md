@@ -23,13 +23,21 @@ The default port for SSH is port 22. It needs to be changed to something else to
 ```
 sudo nano /etc/ssh/sshd_config
 ```
-<img width="1486" height="1228" alt="image" src="https://github.com/user-attachments/assets/3f734b54-8fce-4eb1-9698-602165376266" />
+<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/3f734b54-8fce-4eb1-9698-602165376266" />
 
 ## Uncomment the line for the port and change the port number to something else entirely (e.g. 50983)
 
-## restart the ssh service using the command
+## restart the whole server for the change to take effect
 ```
-sudo systemctl restart ssh
+systemctl status ssh
 ```
 
-# 2- 
+## firewall setup
+
+sudo ufw enable
+
+
+sudo ufw limit 50983/tcp
+
+
+## Docker installation or something else
